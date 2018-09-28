@@ -1,10 +1,10 @@
-# Configuration file name and localisation
+# Configuration file name and localization
 The plugin uses configuration files that describes its behaviour.
 ![form plugin preferences](https://user-images.githubusercontent.com/9281982/30831847-4d9306c6-a249-11e7-9ff2-23d190eab192.png)
 
-The plugin can manage several configuration files, and each configuration file can describe several forms. So it is up to you to put all your forms in a single file or split the forms in several configuration files.
+The plugin can manage several configuration files, and each configuration file can describe several forms. It's up to you decide whether to put all your forms in a single file or split up the forms into several configuration files.
 
-The configuration files can be edited using a graphical editor that shows up in real time the changes of the form properties:
+Configuration files can be edited using a WYSIWYG editor that shows real times changes to form appearance and content.
 ![graphical editor](https://user-images.githubusercontent.com/9281982/30831850-50ebf864-a249-11e7-9965-69b0b39c67f8.png)
 
 # File content

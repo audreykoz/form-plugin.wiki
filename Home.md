@@ -1,6 +1,6 @@
-This is the wiki for the form plugin, which was built for for [Archi](http://www.archimatetool.com/), the free Archimate Tool. The wiki provides more detailed information about how to use the form plugin for common and for more specialized circumstances. 
+This is the wiki for the form plugin, which was built for for [Archi](http://www.archimatetool.com/), the free Archimate Tool. The wiki provides more detailed information about how to use the form plugin for common and specialized circumstances. 
 
-The plugin allows you to present and edit an element's properties through a form template to ease mass element configuration. I.e., you can view and edit 50 elements in the same location instead of navigating to them in Archi individually and then changing their properties. 
+The plugin allows you to view and edit an element's properties through a form template in order to ease mass element configuration. I.e., you can view and edit 50 elements in the same location instead of navigating to them in Archi individually and then changing their properties one by one. 
 
 ## Key functionalities
 * This plugin uses configuration files to understand how to present the forms (e.g. if you want a different form, you need to create a new configuration file)
