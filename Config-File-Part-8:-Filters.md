@@ -1,22 +1,22 @@
 # Filters
-Filters can be used at two locations:
-* in the form definition itself (the **org.archicontribs.form** object)
-* in the generated table lines (the **lines** object)
+Filters can be used in two locations:
+* In the form definition itself (the **org.archicontribs.form** object)
+* In the generated table lines (the **lines** object)
 
 The filters are compound of:
-* **tests** [array] array of individual tests
-  * **attribute** [string] and literal, variable or mix
-  * **value** [string] value to compare the attribute with, using the following operation.
-  * **operation** [string] operation to be done on the attribute. Can be one of:
-    * **exists** checks if the attribute exists (usually used in conjunction with Archi properties)
-    * **equals** compares the attribute to its value (case sensitive)
-    * **iequals** compares the attribute to its value (case insensitive)
-    * **in** compare the attribute to every comma separated value (case sensitive)
-    * **iin** compare the attribute to every comma separated value (case insensitive)
-    * **matches** checks if the attribute matches the regexp given as value
-* **genre** [string] Specify how to combine the individual tests. Can be one of:
-  * **OR** the test is positive if at lease one of the individual tests is positive
-  * **AND** the test is positive if all the individual tests are positive
+* **tests** [array]: array of individual tests
+  * **attribute** [string]: literal, variable, or mix
+  * **value** [string]: value to compare an attribute to, using the following operation filter. 
+  * **operation** [string]: operation to be done on an attribute. Can be one of:
+    * **exists:** checks if an attribute exists (usually used in conjunction with Archi properties)
+    * **equals:** compares an attribute to its value (case sensitive)
+    * **iequals:** compares an attribute to its value (case insensitive)
+    * **in:** compare the attribute to every comma separated value (case sensitive)
+    * **iin:** compare an attribute to every comma separated value (case insensitive)
+    * **matches:** checks if an attribute matches the regexp given as value
+* **genre** [string]: Specify how to combine the individual tests. Can be one of:
+  * **OR:** the test is positive if at least one of the individual tests is positive
+  * **AND:** the test is positive if all the individual tests are positive
 
 # Examples
 the following filter may be used to retrieve all the Archi elements (but not the relationships):
@@ -73,7 +73,7 @@ The following filter may be used to retrieve all the relationships:
 }
 ```
 
-The following filter may be used to retrieve all the assignment and realization relationships that source a device or a node and that target a system software or an application component:
+The following filter may be used to retrieve all the assignment and realization relationships that have a device or a node as a source and have a system software or an application component as target:
 ```
 "filter": {
     "genre": "AND",

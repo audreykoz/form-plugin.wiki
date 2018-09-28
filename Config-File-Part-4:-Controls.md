@@ -7,7 +7,7 @@ Each control may have the following properties (case insensitive):
   * **text**: updatable text string
   * **combo**: list of acceptable values
   * **check**: check button to specify binary values (like true/false, yes/no, y/n, etc...)
-  * **table**: a table with one line per element and relationship in a view (cf. [config file part 5 : the tables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-5-%3A-the-tables)
+  * **table**: a table with one line per element and relationship in a view (cf. [Config File Part 5: Tables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-5-%3A-the-tables)
 * **x** [integer]: horizontal position (in pixels) of the graphical object (0px is left)
 * **y** [integer]: vertical position (in pixels) of the graphical (0px is top)
 * **width** [integer]: width (in pixels) of the form display window (default: calculated from content)
@@ -19,10 +19,10 @@ Each control may have the following properties (case insensitive):
 (default to regexp if not specified)
 * **text** [string]: literal string to print in the control (for label controls only)
 * **values** [array]: list of valid values for combo and check objects.
-* **variable** [string]: variable to link to to the object (for text, combo and check controls) (cf. [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables))
-* **default** [string]: specifies the default value if the variable has got an empty value (in conjunction with "variable" only) (cf. [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables))
-* **forceDefault** [boolean]: forces the default value even if the variable is not empty (in conjunction with "variable" only) (cf. [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables))
-* **whenempty** [string]: specifies what to do when saving the variable value back to the Archi component, if the variable is empty. It is usually used when the variable is an Archi property (in conjunction with "variable" only) (cf. [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables)). 
+* **variable** [string]: variable to link to to the object (for text, combo and check controls) (cf. [Config File Part 6: Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables))
+* **default** [string]: specifies the default value if the variable has got an empty value (in conjunction with "variable" only) (cf. [Config File Part 6: Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables))
+* **forceDefault** [boolean]: forces the default value even if the variable is not empty (in conjunction with "variable" only) (cf. [Config File Part 6: Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables))
+* **whenempty** [string]: specifies what to do when saving the variable value back to the Archi component, if the variable is empty. It is usually used when the variable is an Archi property (in conjunction with "variable" only) (cf. [Config File Part 6: Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables)). 
 It may be one of:
   * **ignore**: don't save the Archi property and leave the component untouched. If the Archi property existed, its value is saved. If the Archi property did not exist, no value is saved.
   * **create**: creates the Archi property with an empty value
