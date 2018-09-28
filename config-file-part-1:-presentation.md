@@ -8,14 +8,19 @@ The configuration files can be edited using a graphical editor that shows up in 
 ![graphical editor](https://user-images.githubusercontent.com/9281982/30831850-50ebf864-a249-11e7-9965-69b0b39c67f8.png)
 
 # File content
-Alternatively, configuration files can be edited manually. They are **JSON** files and therefore must comply with the JSON syntax:
-* Data is in name/value pairs
+Alternatively, configuration files can be edited manually in a text editor or IDE. They are **JSON** files and therefore must comply with the JSON syntax:
 * Data is separated by commas
-* Curly braces hold objects
-* Square brackets hold arrays
+* Curly braces hold objects 
+* Square brackets hold arrays 
+* Data is in {"NAME":"VALUE"} pairs
+* Nested objects follow the above rules and look like 
+{"MAIN_OBJECT":{"NESTED_OBJECT_1":"DATA1", "NESTED_OBJECT_2": "DATA2"}}
+
+For a more thorough overview  of JSON syntax visit [this link](www.w3schools.com/Js/js_json_syntax.asp)
 
 # File content validation
-The lib used to parse the configuration file does not always allow to retrieve the line numbers that hold errors. To help find errors, it is possible to use online JSON validators providing your JSON file and the following schema:
+The library used to parse the configuration file is not always able to retrieve the line numbers that hold errors when you're editing your JSON file. If you'd like to get more accurate errors, we recommend using the native JSON error handler that your IDE uses (if you're using an IDE) or by visiting a JSON syntax editor online. One suggestion is [jsonlint.com](https://jsonlint.com/)
+
 ```json
 {
   "$schema": "http://json-schema.org/draft-04/schema#",

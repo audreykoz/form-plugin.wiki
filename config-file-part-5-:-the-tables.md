@@ -1,37 +1,37 @@
 # The tables
 In addition to simple controls, tabs can also contain tables which can organize controls in rows and columns. The standard properties may be defined:
-* **x** [integer]: horizontal position, in pixels, of the table (0 is left)
-* **y** [integer]: vertical position, in pixels, of the table (0 is top)
+* **x** [integer]: horizontal position (in pixels) of the table (0px is left)
+* **y** [integer]: vertical position (in pixels) of the table (0px is top)
 * **width** [integer]: width (in pixels) of the table (default: calculated from the content)
 * **height** [integer]: height (in pixels) of the table (default: calculated from the content)
-* **background** [string]: color of the object background in RGB comma separated format (default: "240, 240, 240")
-* **foreground** [string]: color of the text color in the object in RGB comma separated format (default: "0, 0, 0")
-* **tooltip** [string]: text shown up when you hover the object with your mouse
+* **background** [string]: color of an object's background in RGB comma separated format (default: "240, 240, 240")
+* **foreground** [string]: text color of an object in RGB comma separated format (default: "0, 0, 0")
+* **tooltip** [string]: the text that appears when you hover over an object with your cursor
 
 ## Table columns
 In addition to the standard properties, one must define the table columns:
-* **columns** [array]: describe the table columns:
-  * **name** [string]: name of the column used for the column header
-  * **class** [string]: class of the cells in the column. Must be one of label, text, combo or check.
-  * **tooltip** [string]: text shown up when you hover the object with your mouse (default is no tooltip if regexp is not specified, default to the regexp if specified)
-  * **regexp** [string]: (for text columns only) allow to specify a regexp that will change the foreground color of the text: red if the regexp is not matched, green if the regexp is matched.
-  * **text** [string]: (for label controls only) literal string to print in the control
+* **columns** [array]: describe the table columns
+  * **name** [string]: column name used for the column header
+  * **class** [string]: class of the cells in the column. Must be label, text, combo, or check.
+  * **tooltip** [string]: the text that appears when you hover over an object with your cursor (default is no tooltip)
+  * **regexp** [string]: allow one to specify a regexp that will change the foreground color of the text. For example, red if regexp is not matched, green if regexp is matched. (For text columns only. Default to regexp if not specified)
+  * **text** [string]: literal string to print in the control (for label controls only)
   * **values** [array]: list of valid values for combo and check controls.
-  * **variable** [string] (for text, combo and check controls) variable to link to the object (please refer to [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables)
-  * **default** [string] (in conjunction with the "variable" property only) defines the default value of the variable
-  * **whenEmpty** [string] (in conjunction with the "variable" property only) defines what to do during the "save" operation when the value is empty.
+  * **variable** [string]: variable to link to the object (for text, combo and check controls) (please refer to [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables))
+  * **default** [string]: defines the default value of the variable (in conjunction with only the "variable" property) 
+  * **whenEmpty** [string]: defines what to do during the "save" operation when the value is empty (in conjunction with only the "variable" property)
 
 ## Table lines
-After having defined columns, one must define the lines:
-* **lines** [array]: describe the table lines:
-  * **cells** [array]: this property must contain one literal or variable per column (please refer to [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables)). If the corresponding column contains a label, then the literal or variable content is set as the label's "text" property. In case of a text, combo or check control, then the variable is set to the control's variable property.
-  * **generate** [boolean]: must be yes or no.
-    * When the **generate** property is set to **no**, then a single line is created and the variables refer to the form's selected object.
-    * when the **generate** property is set to **yes**, then one line is generated per child of the form's selected object.
-  * **filter** {JSON object} (used with generated lines only) allow to restrict the list of children to add in the table (please refer to [config file part 8 : filters](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-8-%3A-filters))
+After defining columns, you must define your lines (rows):
+* **lines** [array]: describe the table lines
+  * **cells** [array]: this property must contain one variable or literal per column (please refer to [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables)). If the corresponding column contains a label, then the literal or variable content is set as the label's "text" property. In case of a text, combo, or check control, the variable is set to the control's variable property.
+  * **generate** [boolean]: must be **yes** or **no**
+    * When the **generate** property is set to **no**, a single line is created and the variables refer to the form's selected object.
+    * when the **generate** property is set to **yes**, one line is generated per child of the form's selected object.
+  * **filter** {JSON object}: allow one to restrict the list of children added in the table (used with generated lines only) (please refer to [config file part 8 : filters](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-8-%3A-filters))
 
-# Example
-In the following example we supposes the form refers to a view, the table will contain one line per element in the view:
+# Examples
+In the following two exampes we create tables for a form that refers to a view. This table will contain one line per element in the view:
 ```json
 {
     "class": "table",
@@ -46,8 +46,8 @@ In the following example we supposes the form refers to a view, the table will c
     "excelFirstLine": 1,
     "columns": [
         {"name": "Class",         "ExcelColumn": "A",  "excelCellType": "String", "excelDefault": "zero", "width": 200,  "class": "label",  "fontItalic": true },
-        {"name": "Name",          "ExcelColumn": "B",  "excelCellType": "String", "excelDefault": "zero", "width": 200,  "class": "text"    "fontBold": true   },
-        {"name": "Describes",     "ExcelColumn": "C",  "excelCellType": "String", "excelDefault": "zero", "width": 400,  "class": "combo",  "values": ["the past", "the present", "the future"],  "fontSize": 11  },
+        {"name": "Name",          "ExcelColumn": "B",  "excelCellType": "String", "excelDefault": "zero", "width": 200,  "class": "text",    "fontBold": true   },
+        {"name": "Describes",     "ExcelColumn": "C",  "excelCellType": "String", "excelDefault": "zero", "width": 400,  "class": "combo",  "values": ["the past", "the present", "the future"],  "fontSize": 11  }
     ],
     "lines": [
         {
@@ -99,7 +99,7 @@ In the following example we supposes the form refers to a view, the table will c
 }
 ```
 
-And this one will contain one line per relationship in the view:
+This table will contain one line per relationship in a view:
 ```json
 {
     "class": "table",
@@ -115,7 +115,7 @@ And this one will contain one line per relationship in the view:
     "columns": [
         {"name": "Class",         "ExcelColumn": "A",  "excelCellType": "String", "excelDefault": "zero", "width": 200,  "class": "label" },
         {"name": "Name",          "ExcelColumn": "B",  "excelCellType": "String", "excelDefault": "zero", "width": 200,  "class": "text"  },
-        {"name": "Describes",     "ExcelColumn": "C",  "excelCellType": "String", "excelDefault": "zero", "width": 400,  "class": "combo",  "values": ["the past", "the present", "the future"]  },
+        {"name": "Describes",     "ExcelColumn": "C",  "excelCellType": "String", "excelDefault": "zero", "width": 400,  "class": "combo",  "values": ["the past", "the present", "the future"]  }
     ],
     "lines": [
         {

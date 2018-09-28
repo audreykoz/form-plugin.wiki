@@ -1,5 +1,5 @@
-The forms plugin allows to present Archi objects properties in a form to ease their consultation or updates.
+In order to run a form, you need to select an element, folder, or view in Archi, although you can select multiple objects to run the form against. Right clicking on these items will display Archi's context menu. Select "FORM_NAME for FOLDER/ELEMENT/VIEW (FOLDER/ELEMENT/VIEW_NAME)", and the form will be run against  your objects and displayed. 
+ 
+ Once the form has been run, you can view and edit info within the form. For example, if you run a form on an Archi model that contains 20 different elements with names, documentation, and a property called "Element_Potato", and you've configured your form to display all of these values, you should be able to select an element inside the form and edit any of the above values. Changes made in the form will sync with Archi, although there is a small amount of lag time between makes changes, closing the form, and having those changes reflected in Archi (especially if you've changed many properties for many elements in your model).  
 
-One needs therefore to select one or several components and then right click. The form menu will then add menu entries accordingly to the configuration files:
-
-![menu](https://cloud.githubusercontent.com/assets/9281982/26328523/b5ecf10a-3f43-11e7-80c6-57c2b1cce22b.png)
+ # *PUT NEW PICTURE HERE*

@@ -1,33 +1,35 @@
 # The controls
-Each tab contains controls (at lease one) that will allow to show up (and possibly) update Archi properties.
+Each tab contaiuns at least 1 control that displays and/or updates Archi properties.
 
-Each control might have the following properties (case insensitive):
-* **class** [string]: class of the graphical object (mandatory). It must be one of:
-  * **label**: read only text string
-  * **text**: update-able text string
+Each control may have the following properties (case insensitive):
+* **class** [string]: class of the graphical object. This property is **mandatory**, and must be one of the following:
+  * **label**: read-only text string
+  * **text**: updatable text string
   * **combo**: list of acceptable values
-  * **check**: check button to specify binary values (like true/false, yes/no, ...)
-  * **table**: create a table with one line per element and relationship in the view (cf. [config file part 5 : the tables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-5-%3A-the-tables)
-* **x** [integer]: horizontal position, in pixels, of the graphical object (0 is left)
-* **y** [integer]: vertical position, in pixels, of the graphical (0 is top)
-* **width** [integer]: width (in pixels) of the form window (default: calculated from the content)
-* **height** [integer]: height (in pixels) of the form window (default: calculated from the content)
+  * **check**: check button to specify binary values (like true/false, yes/no, y/n, etc...)
+  * **table**: a table with one line per element and relationship in a view (cf. [config file part 5 : the tables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-5-%3A-the-tables)
+* **x** [integer]: horizontal position (in pixels) of the graphical object (0px is left)
+* **y** [integer]: vertical position (in pixels) of the graphical (0px is top)
+* **width** [integer]: width (in pixels) of the form display window (default: calculated from content)
+* **height** [integer]: height (in pixels) of the form display window (default: calculated from content)
 * **background** [string]: color of the object background in RGB comma separated format (default: "240, 240, 240")
 * **foreground** [string]: color of the text color in the object in RGB comma separated format (default: "0, 0, 0")
-* **tooltip** [string]: text shown up when you hover the object with your mouse (default is no tooltip if regexp is not specified, default to the regexp if specified)
-* **regexp** [string]: (for text controls only) allow to specify a regexp that will change the foreground color of the text: red if the regexp is not matched, green if the regexp is matched.
-* **text** [string]: (for label controls only)literal string to print in the control
+* **tooltip** [string]: the text that appears when you hover over an object with your cursor (default is no tooltip)
+* **regexp** [string]: (for text controls only) allow to specify a regexp that will change the foreground color of the text: red if the regexp is not matched, green if the regexp is matched. 
+(default to regexp if not specified)
+* **text** [string]: literal string to print in the control (for label controls only)
 * **values** [array]: list of valid values for combo and check objects.
-* **variable** [string] (for text, combo and check controls) variable to link to to the object (cf. [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables)
-* **default** [string] (in conjunction with "variable" only) specifies the default value if the variable has got an empty value (cf. [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables)
-* **forceDefault** [boolean] (in conjunction with "variable" only) forces the default value even if the variable is not empty (cf. [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables)
-* **whenempty** [string] (in conjunction with "variable" only) specifies what to do when saving the variable value back to the Archi component, if the variable is empty. It is usually used when the variable is an Archi property (cf. [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables). It may be one of:
-  * **ignore**: do not save the Archi property and leave the component untouched: If the Archi property was existing, is keeps its value. If the Archi property did not exist, it is not created.
+* **variable** [string]: variable to link to to the object (for text, combo and check controls) (cf. [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables))
+* **default** [string]: specifies the default value if the variable has got an empty value (in conjunction with "variable" only) (cf. [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables))
+* **forceDefault** [boolean]: forces the default value even if the variable is not empty (in conjunction with "variable" only) (cf. [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables))
+* **whenempty** [string]: specifies what to do when saving the variable value back to the Archi component, if the variable is empty. It is usually used when the variable is an Archi property (in conjunction with "variable" only) (cf. [config file part 6 : the variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables)). 
+It may be one of:
+  * **ignore**: don't save the Archi property and leave the component untouched. If the Archi property existed, its value is saved. If the Archi property did not exist, no value is saved.
   * **create**: creates the Archi property with an empty value
-  * **delete**: If the Archi property was existing, deletes it.
+  * **delete**: If the Archi property exists, delete it
 
 # Example
-The following file fills the tabs with label, text and combo controls:
+The following example file creates tabs and fills them with label, text, and combo controls:
 ```json
 {
     "version": 2,
@@ -152,7 +154,7 @@ The following file fills the tabs with label, text and combo controls:
                             "fontSize": 12,
                             "fontBold": false,
                             "fontItalic": false,
-                            "text": "Language",
+                            "text": "Language"
                         },
                         {
                             "class": "combo",

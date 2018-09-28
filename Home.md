@@ -1,17 +1,11 @@
-This is a plugin for [Archi](http://www.archimatetool.com/), the free Archimate Tool.
+This is the wiki for the form plugin, which was built for for [Archi](http://www.archimatetool.com/), the free Archimate Tool. The wiki provides more detailed information about how to use the form plugin for common and for more specialized circumstances. 
 
-It allows to present the objects properties in forms to ease there filling-in.
+The plugin allows you to present and edit an element's properties through a form template to ease mass element configuration. I.e., you can view and edit 50 elements in the same location instead of navigating to them in Archi individually and then changing their properties. 
 
 ## Key functionalities
-* It uses configuration files to know how to present the forms
-* No need to know programming to create the forms, just to edit the configuration files (JSON)
-* Each form is split in tabs to organise data
-* Properties can be shown in the following controls:
-  * label : to show read-only values
-  * text : to allow values edition
-  * combo : to provide a list of valid values
-  * check : when binary valid versions (yes/no, true/false, ...)
-  * table : when the same properties apply to a serie of objects
-The forms are available by right-clicking (context menu) on any Archi component.
-
-Please consult the other pages of the wiki for more information.
+* This plugin uses configuration files to understand how to present the forms (e.g. if you want a different form, you need to create a new configuration file)
+* No programming experience is needed to create the forms, just edit the configuration file using the 
+WYSIWYG editor in the plugin preferences page (select the graphical editor button) or by editing the configuration file (JSON).
+* Forms are split into tabs to organize model data
+* Forms are run by right-clicking any Archi component and then selecting the name of the form you created in the context menu.
+* Forms can be exported to an Excel spreadsheet
