@@ -1,0 +1,30 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [],
+    "order": [
+      "Home.md",
+      "Plugin-Installation.md",
+      "Config-File-Part-1:-Presentation.md",
+      "Config-File-Part-2:-Forms.md",
+      "Config-File-Part-3:-Tabs.md",
+      "Config-File-Part-4:-Controls.md",
+      "Config-File-Part-5:-Tables.md",
+      "Config-File-Part-6:-Variables.md",
+      "Config-File-Part-7:-Exporting-to-Excel.md",
+      "Config-File-Part-8:-Filters.md",
+      "Deploy-a-Form.md",
+      "Log-file.md",
+      "Roadmap.md"
+    ]
+  },
+  "separator": ":-",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
