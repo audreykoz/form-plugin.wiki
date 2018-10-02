@@ -17,18 +17,18 @@ In addition to the standard properties, one must define the table columns:
   * **regexp** [string]: allow one to specify a regexp that will change the foreground color of the text. For example, red if regexp is not matched, green if regexp is matched. (For text columns only. Default to regexp if not specified)
   * **text** [string]: literal string to print in the control (for label controls only)
   * **values** [array]: list of valid values for combo and check controls.
-  * **variable** [string]: variable to link to the object (for text, combo and check controls) (please refer to [Config File Part 6: Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables))
+  * **variable** [string]: variable to link to the object (for text, combo and check controls) (please refer to [Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables))
   * **default** [string]: defines the default value of the variable (in conjunction with only the "variable" property) 
   * **whenEmpty** [string]: defines what to do during the "save" operation when the value is empty (in conjunction with only the "variable" property)
 
 ## Table lines
 After defining columns, you must define your lines (rows):
 * **lines** [array]: describe the table lines
-  * **cells** [array]: this property must contain one variable or literal per column (please refer to [Config File Part 6: Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables)). If the corresponding column contains a label, then the literal or variable content is set as the label's "text" property. In case of a text, combo, or check control, the variable is set to the control's variable property.
+  * **cells** [array]: this property must contain one variable or literal per column (please refer to [Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables)). If the corresponding column contains a label, then the literal or variable content is set as the label's "text" property. In case of a text, combo, or check control, the variable is set to the control's variable property.
   * **generate** [boolean]: must be **yes** or **no**
     * When the **generate** property is set to **no**, a single line is created and the variables refer to the form's selected object.
     * when the **generate** property is set to **yes**, one line is generated per child of the form's selected object.
-  * **filter** {JSON object}: allow one to restrict the list of children added in the table (used with generated lines only) (please refer to [Config File Part 8: Filters](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-8-%3A-filters))
+  * **filter** {JSON object}: allow one to restrict the list of children added in the table (used with generated lines only) (please refer to [Filters](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-8-%3A-filters))
 
 # Examples
 In the following two exampes we create tables for a form that refers to a view. This table will contain one line per element in the view:

@@ -1,5 +1,5 @@
 # The tabs
-Each form is composed of tabs (at least one) that will show up the graphical objects in the form display window.
+Each form is composed of tabs (at least one) that will display graphical objects in the form display window.
 
 Each tab may have the following properties (case insensitive):
 * **name** [string]: name of the tab (default: "(no name)")

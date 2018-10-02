@@ -19,12 +19,12 @@ Each form can be parameterized using the following properties (case insensitive)
   * **selected** : the form refers to any selected object in the view. In this case, the number of menu entries is limited to 5 per form.
   * **view**: the form refers to the view itself. In this case, only one menu entry is shown per form even if several objects are selected in the view.
   * **model**: the form refers to the model. In this case, only one menu entry is shown per form even if several objects are selected in the view.
-* **filter** [array]: allows you to filter the objects a form is applied to (please refer to ["Config File Part 8: Filters"](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-8-:-filters) for more details)
-* **whenEmpty** [string]: the default behaviour when the plugin sets a variable to an empty value (please refer to ["Config File Part 6: Variables"](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-:-the-variables) for more details)
-* **tabs** [array]: the list of the tabs to create in the form display window. At least one tab must be created (please refer to ["Config File Part 3: Tabs"](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-3:-the-tabs) for more details)
+* **filter** [array]: allows you to filter the objects a form is applied to (please refer to [Filters](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-8-:-filters) for more details)
+* **whenEmpty** [string]: the default behaviour when the plugin sets a variable to an empty value (please refer to [Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-:-the-variables) for more details)
+* **tabs** [array]: the list of the tabs to create in the form display window. At least one tab must be created (please refer to [Tabs](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-3:-the-tabs) for more details)
 
-# The Archi's component referred by the form
-Please note that forms are always applied to an Archi component (the whole model, a view, an element, or a relationship). By default, all the variables used in the form will refer to the component you choose to run the form on (please refer to ["Config File Part 6: Variables"](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-:-the-variables) for more details)
+# The Archi component referred to by the form
+Please note that forms are always applied to an Archi component (the whole model, a view, an element, or a relationship). By default, all the variables used in the form will refer to the component you choose to run the form on (please refer to [Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-:-the-variables) for more details)
 
 # Example
 As an example, the following file creates two empty forms with the same name. The first one will apply to the view where the right-click took place, and the second one will apply to the selected objects in the view (if there are any):
