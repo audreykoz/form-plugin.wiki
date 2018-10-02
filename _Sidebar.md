@@ -1,6 +1,6 @@
   * [Home](./Home)
   * [Plugin Installation](./Plugin-Installation)
-  * Configuration Files 
+  * [Configuration Files](./Config-File-Part-1%3A-Presentation)
     * [Presentation](./Config-File-Part-1%3A-Presentation)
     * [Forms](./Config-File-Part-2%3A-Forms)
     * [Tabs](./Config-File-Part-3%3A-Tabs)
