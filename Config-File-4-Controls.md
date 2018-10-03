@@ -1,4 +1,4 @@
-# The controls
+# Tab Controls
 Each tab contains at least 1 control that displays and/or updates Archi properties.
 
 Each control may have the following properties (case insensitive):
@@ -28,7 +28,7 @@ It may be one of:
   * **create**: creates the Archi property with an empty value
   * **delete**: If the Archi property exists, delete it
 
-# Example
+# Tab Control Example
 The following example file creates tabs and fills them with label, text, and combo controls:
 ```json
 {

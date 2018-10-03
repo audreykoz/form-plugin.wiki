@@ -18,8 +18,8 @@ The filters are compound of:
   * **OR:** the test is positive if at least one of the individual tests is positive
   * **AND:** the test is positive if all the individual tests are positive
 
-# Examples
-the following filter may be used to retrieve all the Archi elements (but not the relationships):
+# Filter Examples
+The following filter may be used to retrieve all Archi elements (but not their relationships):
 ```
 "filter": {
     "genre": "OR",

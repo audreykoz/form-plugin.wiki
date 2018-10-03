@@ -1,4 +1,4 @@
-# The tabs
+# Tabs 
 Each form is composed of tabs (at least one) that will display graphical objects in the form display window.
 
 Each tab may have the following properties (case insensitive):

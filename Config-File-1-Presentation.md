@@ -1,14 +1,14 @@
-# Configuration file name and localization
-The plugin uses configuration files that describes its behaviour.
+# Configuration file names and localization
+The plugin uses configuration files to configure its behaviour.
 ![form plugin preferences](https://user-images.githubusercontent.com/9281982/30831847-4d9306c6-a249-11e7-9ff2-23d190eab192.png)
 
 The plugin can manage several configuration files, and each configuration file can describe several forms. It's up to you decide whether to put all your forms in a single file or split up the forms into several configuration files.
 
-Configuration files can be edited using a WYSIWYG editor that shows real times changes to form appearance and content.
+Configuration files can be edited using the WYSIWYG editor which shows real times changes to the form appearance and content.
 ![graphical editor](https://user-images.githubusercontent.com/9281982/30831850-50ebf864-a249-11e7-9965-69b0b39c67f8.png)
 
-# File content
-Alternatively, configuration files can be edited manually in a text editor or IDE. They are **JSON** files and therefore must comply with the JSON syntax:
+# File Content
+Alternatively, configuration files can be edited manually in a text editor or IDE. They are **JSON** files and therefore must comply with JSON syntax:
 * Data is separated by commas
 * Curly braces hold objects 
 * Square brackets hold arrays 
@@ -18,8 +18,8 @@ Alternatively, configuration files can be edited manually in a text editor or ID
 
 For a more thorough overview  of JSON syntax visit [this link](www.w3schools.com/Js/js_json_syntax.asp)
 
-# File content validation
-The library used to parse the configuration file is not always able to retrieve the line numbers that hold errors when you're editing your JSON file. If you'd like to get more accurate errors, we recommend using the native JSON error handler that your IDE uses (if you're using an IDE) or by visiting a JSON syntax editor online. One suggestion is [jsonlint.com](https://jsonlint.com/)
+# File Content Validation
+The library used to parse the configuration file isn't always able to retrieve the line numbers of errors that appear while you're editing your JSON file. If you'd like to view more accurate errors, we recommend using the native JSON error handler that your IDE uses (if you're using an IDE) or by visiting a JSON syntax editor online. One suggestion is [jsonlint.com](https://jsonlint.com/)
 
 ```json
 {

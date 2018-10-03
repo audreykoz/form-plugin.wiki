@@ -1,9 +1,9 @@
 # File content
 Configuration files contain JSON objects (which begin and end with curly braces) that contain customizable properties for the forms (case insensitive). There are two parameters that **must** be entered for each form:
-* **version**: [integer] must be 2 
-* **org.archicontribs.form**: [object] contains the form to create
+* **version** [integer]: must be 2 
+* **org.archicontribs.form** [object]: contains the form to create
 
-# The forms
+# Form Content
 Each form can be parameterized using the following properties (case insensitive):
 * **Name** [string]: name of the form. This property is **mandatory** and can include variables.
 * **width** [integer]: width (in pixels) of the form window (default: 850px)
@@ -23,11 +23,11 @@ Each form can be parameterized using the following properties (case insensitive)
 * **whenEmpty** [string]: the default behaviour when the plugin sets a variable to an empty value (please refer to [Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-:-the-variables) for more details)
 * **tabs** [array]: the list of the tabs to create in the form display window. At least one tab must be created (please refer to [Tabs](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-3:-the-tabs) for more details)
 
-# The Archi component referred to by the form
+# Form Applications
 Please note that forms are always applied to an Archi component (the whole model, a view, an element, or a relationship). By default, all the variables used in the form will refer to the component you choose to run the form on (please refer to [Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-:-the-variables) for more details)
 
-# Example
-As an example, the following file creates two empty forms with the same name. The first one will apply to the view where the right-click took place, and the second one will apply to the selected objects in the view (if there are any):
+# Example Form
+The following file creates two empty forms with the same name. The first one will apply to the view where the right-click took place, and the second one will apply to the selected objects in the view (if there are any):
 
 ```json
 {

@@ -1,5 +1,5 @@
 # Variables
-## Literals vs variables
+## Literals vs. Variables
 Graphical objects can show up as literals, variables, or a mix of the two:
 * **literals**: any text that doesn't start with a dollar sign ($). As with any string in JSON, literals must also be enclosed with quotes. They are typically used in "text" property of the label controls or "default" property of other controls.
 ```
@@ -17,21 +17,21 @@ Graphical objects can show up as literals, variables, or a mix of the two:
 "Test form for ${class} \"${name}\""
 ```
 
-## Use of variables
+## Use of Variables
 Variables can be used in all controls (label, text, combo, check, table) to access information about an Archi component that a form refers to. The following variables can be used:
 * **${class}** [read only]: component class
 * **${name}** [read/write]: component name
 * **${documentation}** [read/write]: component documentation
 * **${property:xxxxx}** [read/write]: property xxxxx of a component
 
-## Variables scope
+## Variables Scope
 It's possible to access information about a parent of an Archi component using a form that refers to the parent by adding the following prefixes:
 * **view:** information about the view containing a Archi component if the component is a graphical object such as a box or connection.
 * **model:** information about the model that contains an Archi component
 * **source:** refers to the source of a relationship
 * **target:** refers to the target of a relationship
 
-## Variables values
+## Variables Values
 Variable values are typically defined using information from the corresponding Archi component. However, it is possible to change a variable's behaviour when reading or writing a value. This is usually used in conjunction with Archi properties:
 * **default**: sets a default value when the corresponding Archi component's information has an empty or null value. 
 * **forceDefault**: forces the default value, even if the corresponding Archi component's information is defined and has a non-null value.

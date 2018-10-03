@@ -1,4 +1,4 @@
-# The tables
+# Tabs with Tables
 In addition to simple controls, tabs can also contain tables which can organize controls in rows and columns. The standard properties may be defined:
 * **x** [integer]: horizontal position (in pixels) of the table (0px is left)
 * **y** [integer]: vertical position (in pixels) of the table (0px is top)
@@ -8,7 +8,7 @@ In addition to simple controls, tabs can also contain tables which can organize 
 * **foreground** [string]: text color of an object in RGB comma separated format (default: "0, 0, 0")
 * **tooltip** [string]: the text that appears when you hover over an object with your cursor
 
-## Table columns
+## Table Columns
 In addition to the standard properties, one must define the table columns:
 * **columns** [array]: describe the table columns
   * **name** [string]: column name used for the column header
@@ -21,7 +21,7 @@ In addition to the standard properties, one must define the table columns:
   * **default** [string]: defines the default value of the variable (in conjunction with only the "variable" property) 
   * **whenEmpty** [string]: defines what to do during the "save" operation when the value is empty (in conjunction with only the "variable" property)
 
-## Table lines
+## Table Lines
 After defining columns, you must define your lines (rows):
 * **lines** [array]: describe the table lines
   * **cells** [array]: this property must contain one variable or literal per column (please refer to [Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-%3A-the-variables)). If the corresponding column contains a label, then the literal or variable content is set as the label's "text" property. In case of a text, combo, or check control, the variable is set to the control's variable property.
@@ -30,7 +30,7 @@ After defining columns, you must define your lines (rows):
     * when the **generate** property is set to **yes**, one line is generated per child of the form's selected object.
   * **filter** {JSON object}: allow one to restrict the list of children added in the table (used with generated lines only) (please refer to [Filters](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-8-%3A-filters))
 
-# Examples
+# Table Examples
 In the following two exampes we create tables for a form that refers to a view. This table will contain one line per element in the view:
 ```json
 {
