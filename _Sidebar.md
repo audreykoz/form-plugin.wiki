@@ -1,4 +1,4 @@
-## [Home](./Introduction)
+## [Introduction](./Introduction)
 ## [Plugin Installation](./Plugin-Installation)
 ## [Configuration Files](./Config-File-1-Presentation)
 * ### [Presentation](./Config-File-1-Presentation)
