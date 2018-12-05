@@ -1,4 +1,4 @@
-Every graphical object in a form can be exported into an Excel spreadsheet.
+Every graphical object in a form can be exported into an Excel spreadsheet. Please note that the Excel file must be already created with 3 sheets named "elements", "relationship", and "model". File extensions should be .xlsx, .xlt, or .xls. If you would like to configure what is exported to an Excel file, please follow the instructions below: 
 
 For simple objects, provide the following properties (case insensitive):
 * **excelSheet** [string]: the name of your sheet in an Excel file
