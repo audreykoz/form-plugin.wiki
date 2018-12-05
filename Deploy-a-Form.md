@@ -3,4 +3,4 @@ In order to run a form, you need to select an element, folder, or view in Archi,
  
  Once the form has been run, you can view and edit info within the form. For example, if you run a form on an Archi model that contains 20 different elements with names, documentation, and a property called "Element_Color", and you've configured your form to display all of these values, you should be able to select an element inside the form and edit any of the above values. Changes made in the form will sync with Archi, although there is a small amount of lag time between makes changes, closing the form, and having those changes reflected in Archi (especially if you've changed many properties for many elements in your model).  
 
-![form plugin preferences](https://raw.githubusercontent.com/archi-contribs/form-plugin/master/sources/help/img/form-sample2.png)
+![form plugin preferences](https://github.com/audreykoz/form-plugin/blob/master/sources/help/img/running_form.gif)
