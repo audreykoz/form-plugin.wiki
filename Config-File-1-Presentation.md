@@ -16,7 +16,7 @@ Alternatively, configuration files can be edited manually in a text editor or ID
 * Nested objects follow the above rules and look like 
 {"MAIN_OBJECT":{"NESTED_OBJECT_1":"DATA1", "NESTED_OBJECT_2": "DATA2"}}
 
-For a more thorough overview  of JSON syntax visit [this link|www.w3schools.com/Js/js_json_syntax.asp]
+For a more thorough overview  of JSON syntax visit [this link](https://www.w3schools.com/Js/js_json_syntax.asp)
 
 # File Content Validation
 The library used to parse the configuration file isn't always able to retrieve the line numbers of errors that appear while you're editing your JSON file. If you'd like to view more accurate errors, we recommend using the native JSON error handler that your IDE uses (if you're using an IDE) or by visiting a JSON syntax editor online. One suggestion is [jsonlint.com](https://jsonlint.com/)
