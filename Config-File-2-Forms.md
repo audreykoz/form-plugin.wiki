@@ -1,4 +1,4 @@
-# File content
+# File Content
 Configuration files contain JSON objects (which begin and end with curly braces) that contain customizable properties for the forms (case insensitive). There are two parameters that **must** be entered for each form:
 * **version** [integer]: must be 2 
 * **org.archicontribs.form** [object]: contains the form to create
