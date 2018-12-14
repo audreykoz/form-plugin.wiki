@@ -16,7 +16,7 @@ For tables, the following properties must be provided in the "table" section:
 * **excelSheet** [string]: the name of your sheet in an Excel file
 * **excelFirstLine** [integer]: the number of the first Excel line where the table lines should be inserted. 
 
-The following property must be provided in the "column" sections:
+For columns, the following properties must be provided in the "column" section:
 * **excelColumn** [string]: reference number of an Excel column.
 * **excelCellType** [string]: type of Excel cell. Must be one of:
   - **string** (the default)

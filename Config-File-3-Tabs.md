@@ -1,7 +1,6 @@
 # Tabs 
-Each form is composed of tabs (at least one) that will display graphical objects in the form display window.
-
-Each tab may have the following properties (case insensitive):
+Each form is composed of at least 1 tab that displays graphical objects in the form display window.
+Each tab must have the following properties (case insensitive):
 * **name** [string]: name of the tab (default: "(no name)")
 * **background** [string]: color of the form window background in RGB comma separated format (default: "240, 240, 240")
 * **controls** [array]: list of the graphical objects to appear

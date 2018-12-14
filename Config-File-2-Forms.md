@@ -1,10 +1,10 @@
 # File Content
-Configuration files contain JSON objects (which begin and end with curly braces) that contain customizable properties for the forms (case insensitive). There are two parameters that **must** be entered for each form:
+Configuration files contain JSON objects (which begin and end with curly braces) that contain customizable properties for the forms (case insensitive). There are two parameters that must be entered for each form:
 * **version** [integer]: must be 2 
 * **org.archicontribs.form** [object]: contains the form to create
 
 # Form Content
-Each form can be parameterized using the following properties (case insensitive):
+Each form can be further customized using the following properties (case insensitive):
 * **Name** [string]: name of the form. This property is **mandatory** and can include variables.
 * **width** [integer]: width (in pixels) of the form window (default: 850px)
 * **height** [integer]: height (in pixels) of the form window (default: 600px)
@@ -24,7 +24,7 @@ Each form can be parameterized using the following properties (case insensitive)
 * **tabs** [array]: the list of the tabs to create in the form display window. At least one tab must be created (please refer to [Tabs](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-3:-the-tabs) for more details)
 
 # Form Applications
-Please note that forms are always applied to an Archi component (the whole model, a view, an element, or a relationship). By default, all the variables used in the form will refer to the component you choose to run the form on (please refer to [Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-:-the-variables) for more details)
+Please note that forms are always applied to an Archi component (the whole model, a view, an element, or a relationship). By default, all variables used in a form will refer to the component you choose to run the form on (please refer to [Variables](https://github.com/archi-contribs/form-plugin/wiki/config-file-part-6-:-the-variables) for more details)
 
 # Example Form
 The following file creates two empty forms with the same name. The first one will apply to the view where the right-click took place, and the second one will apply to the selected objects in the view (if there are any):

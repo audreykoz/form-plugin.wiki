@@ -1,5 +1,5 @@
 # Tabs with Tables
-In addition to simple controls, tabs can also contain tables which can organize controls in rows and columns. The standard properties may be defined:
+In addition to simple controls, tabs can also contain tables which can organize controls into rows and columns. The standard properties must be defined:
 * **x** [integer]: horizontal position (in pixels) of the table (0px is left)
 * **y** [integer]: vertical position (in pixels) of the table (0px is top)
 * **width** [integer]: width (in pixels) of the table (default: calculated from the content)

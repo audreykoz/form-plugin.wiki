@@ -1,4 +1,4 @@
-# Configuration file names and localization
+# Configuration file name and localization
 The plugin uses configuration files to configure its behaviour.
 ![form plugin preferences](https://user-images.githubusercontent.com/9281982/30831847-4d9306c6-a249-11e7-9ff2-23d190eab192.png)
 

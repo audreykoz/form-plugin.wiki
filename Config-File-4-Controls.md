@@ -1,7 +1,7 @@
 # Tab Controls
 Each tab contains at least 1 control that displays and/or updates Archi properties.
 
-Each control may have the following properties (case insensitive):
+Each control must have the following properties (case insensitive):
 * **class** [string]: class of the graphical object. This property is **mandatory**, and must be one of the following:
   * **label**: read-only text string
   * **text**: updatable text string

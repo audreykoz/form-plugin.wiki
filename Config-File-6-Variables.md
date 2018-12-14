@@ -1,5 +1,4 @@
-# Variables
-## Literals vs. Variables
+# Literals vs. Variables
 Graphical objects can show up as literals, variables, or a mix of the two:
 * **literals**: any text that doesn't start with a dollar sign ($). As with any string in JSON, literals must also be enclosed with quotes. They are typically used in "text" property of the label controls or "default" property of other controls.
 ```
@@ -26,7 +25,7 @@ Variables can be used in all controls (label, text, combo, check, table) to acce
 
 ## Variables Scope
 It's possible to access information about a parent of an Archi component using a form that refers to the parent by adding the following prefixes:
-* **view:** information about the view containing a Archi component if the component is a graphical object such as a box or connection.
+* **view:** information about the view containing an Archi component if the component is a graphical object such as a box or connection.
 * **model:** information about the model that contains an Archi component
 * **source:** refers to the source of a relationship
 * **target:** refers to the target of a relationship
